@@ -8,8 +8,6 @@
 
 Empreinte : `39AC F4C4 5315 EE24 40EF  AF6F 6CDD 5430 F600 C29E`
 
-Également disponible dans [`publickey.asc`](publickey.asc) et sur [ce gist](https://gist.github.com/AdrienDeu/ed77bbbc953b62cdb1529390a73723d0).
-
 ```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
